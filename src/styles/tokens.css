@@ -1,0 +1,13 @@
+:root {
+  --cream: #f5f0e7;
+  --paper: #fbf8f2;
+  --ink: #34241f;
+  --brown: #39251f;
+  --brown-deep: #2e1c17;
+  --muted: #9b8d7e;
+  --caramel: #c78d59;
+  --accent-gold: #d3a06f;
+  --line: rgba(57, 37, 31, 0.16);
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --sans: "DM Sans", Arial, sans-serif;
+}
